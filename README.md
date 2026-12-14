@@ -42,14 +42,37 @@ RawSLAM is implemented on top of [MonoGS](https://github.com/muskie82/MonoGS). I
 
 The baselines of the paper, adapted to HDR input. Each fork points to its adapted rasterizer, so it is installed with the rest of the method.
 
-| Method | Our fork | Rasterizer fork | Original |
-|---|---|---|---|
-| SplaTAM | [RawSLAM-SplaTAM](https://github.com/marinaog/RawSLAM-SplaTAM) | [RawSLAM-diff-gaussian-rasterization-w-depth](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-depth) (git submodule) | [spla-tam/SplaTAM](https://github.com/spla-tam/SplaTAM) |
-| Gaussian-SLAM | [RawSLAM-Gaussian-SLAM](https://github.com/marinaog/RawSLAM-Gaussian-SLAM) | [RawSLAM-gaussian_rasterizer](https://github.com/marinaog/RawSLAM-gaussian_rasterizer) (installed by `environment.yml`) | [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM) |
-| DROID-W | [RawSLAM-DROID-W](https://github.com/marinaog/RawSLAM-DROID-W) | [RawSLAM-diff-gaussian-rasterization-w-pose](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-pose) (git submodule, shared with RawSLAM) | [MoyangLi00/DROID-W](https://github.com/MoyangLi00/DROID-W) |
-| ORB-SLAM2 | [RawSLAM-ORB_SLAM2](https://github.com/marinaog/RawSLAM-ORB_SLAM2) | — | [raulmur/ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2) |
+### [marinaog/RawSLAM-SplaTAM](https://github.com/marinaog/RawSLAM-SplaTAM)
 
-Clone the forks with submodules using `git clone --recursive`.
+```bash
+git clone --recursive https://github.com/marinaog/RawSLAM-SplaTAM.git
+```
+
+Adapted from [SplaTAM](https://github.com/spla-tam/SplaTAM). Rasterizer: [RawSLAM-diff-gaussian-rasterization-w-depth](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-depth) (git submodule).
+
+### [marinaog/RawSLAM-Gaussian-SLAM](https://github.com/marinaog/RawSLAM-Gaussian-SLAM)
+
+```bash
+git clone https://github.com/marinaog/RawSLAM-Gaussian-SLAM.git
+```
+
+Adapted from [Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM). Rasterizer: [RawSLAM-gaussian_rasterizer](https://github.com/marinaog/RawSLAM-gaussian_rasterizer) (installed by `environment.yml`).
+
+### [marinaog/RawSLAM-DROID-W](https://github.com/marinaog/RawSLAM-DROID-W)
+
+```bash
+git clone --recursive https://github.com/marinaog/RawSLAM-DROID-W.git
+```
+
+Adapted from [DROID-W](https://github.com/MoyangLi00/DROID-W). Rasterizer: [RawSLAM-diff-gaussian-rasterization-w-pose](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-pose) (git submodule, the same one as RawSLAM).
+
+### [marinaog/RawSLAM-ORB_SLAM2](https://github.com/marinaog/RawSLAM-ORB_SLAM2)
+
+```bash
+git clone https://github.com/marinaog/RawSLAM-ORB_SLAM2.git
+```
+
+Adapted from [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2).
 
 # 3. Dataset recording
 
