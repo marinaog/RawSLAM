@@ -1,4 +1,82 @@
-# RawSLAM 
-Code coming soon. 
+<p align="center">
 
-Project page: https://robotics-upo.github.io/RawSLAM/
+  <h1 align="center">RawSLAM: Online HDR Gaussian SLAM from Linear Radiance</h1>
+  <p align="center">
+    <a href="https://scholar.google.com/citations?user=vg4rVmUAAAAJ&hl=es"><strong>Marina Orozco González</strong></a>
+    ·
+    <a href="https://scholar.google.es/citations?user=BNdMkI8AAAAJ&hl=es"><strong>Luis Merino</strong></a>
+  </p>
+  <p align="center"><a href="https://robotics.upo.es/">Service Robotics Lab</a> · Universidad Pablo de Olavide</p>
+
+  <h3 align="center">3DV 2027</h3>
+
+  <h3 align="center"><a href="https://arxiv.org/abs/2609.20589">Paper</a> | <a href="https://huggingface.co/datasets/marinaog00/RawSLAM">Dataset</a> | <a href="https://marinaog.github.io/RawSLAM/">Project Page</a></h3>
+  <div align="center"></div>
+</p>
+
+<p align="center">
+  <a href="https://marinaog.github.io/RawSLAM/">
+    <img src="docs/static/videos/christmas/readme_teaser.webp" alt="RawSLAM teaser: LDR vs HDR novel views of the christmas scene" width="100%">
+  </a>
+</p>
+<p align="center">
+Novel views of the <i>christmas</i> scene rendered by our pipeline trained on 8-bit LDR input (left) and on 16-bit linear HDR input (right), shown as linear radiance above the diagonal and display-encoded below it.
+The HDR map stores linear scene radiance, so its novel views can be re-exposed and white-balanced after capture: try it in the interactive viewer on the <a href="https://marinaog.github.io/RawSLAM/">project page</a>.
+</p>
+<br>
+
+This repository is the entry point to the RawSLAM code. Every method lives in a fork of its original repository, so our changes can be read as a diff against the upstream code.
+
+# 1. RawSLAM
+
+Our method is built on [MonoGS](https://github.com/muskie82/MonoGS):
+
+| Code | Rasterizer |
+|---|---|
+| [**RawSLAM-MonoGS**](https://github.com/marinaog/RawSLAM-MonoGS) | [RawSLAM-diff-gaussian-rasterization-w-pose](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-pose) (git submodule) |
+
+```bash
+git clone --recursive https://github.com/marinaog/RawSLAM-MonoGS.git
+```
+
+See its README for installation and usage.
+
+# 2. Baselines
+
+The baselines of the paper, adapted to HDR input. Each fork points to its adapted rasterizer, so it is installed with the rest of the method.
+
+| Method | Our fork | Rasterizer fork | Original |
+|---|---|---|---|
+| SplaTAM | [RawSLAM-SplaTAM](https://github.com/marinaog/RawSLAM-SplaTAM) | [RawSLAM-diff-gaussian-rasterization-w-depth](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-depth) (git submodule) | [spla-tam/SplaTAM](https://github.com/spla-tam/SplaTAM) |
+| Gaussian-SLAM | [RawSLAM-Gaussian-SLAM](https://github.com/marinaog/RawSLAM-Gaussian-SLAM) | [RawSLAM-gaussian_rasterizer](https://github.com/marinaog/RawSLAM-gaussian_rasterizer) (installed by `environment.yml`) | [VladimirYugay/Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM) |
+| DROID-W | [RawSLAM-DROID-W](https://github.com/marinaog/RawSLAM-DROID-W) | [RawSLAM-diff-gaussian-rasterization-w-pose](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-pose) (git submodule, shared with RawSLAM) | [MoyangLi00/DROID-W](https://github.com/MoyangLi00/DROID-W) |
+| ORB-SLAM2 | [RawSLAM-ORB_SLAM2](https://github.com/marinaog/RawSLAM-ORB_SLAM2) | — | [raulmur/ORB_SLAM2](https://github.com/raulmur/ORB_SLAM2) |
+
+Clone the forks with submodules using `git clone --recursive`.
+
+# 3. Dataset recording
+
+[**Record-from-RealSense**](https://github.com/marinaog/Record-from-RealSense) is the code used to record the RawSLAM dataset: it captures RAW, sRGB, depth and IMU data from Intel RealSense cameras and synchronizes them with ground-truth poses from a motion-capture system.
+
+The dataset is available on Hugging Face in two parts: [part 1](https://huggingface.co/datasets/marinaog00/RawSLAM) and [part 2](https://huggingface.co/datasets/marinaog002/rawslam2) (*candles* scene).
+
+# Citation
+
+If you use RawSLAM or its dataset, please cite:
+
+```bibtex
+@inproceedings{orozco2027rawslam,
+  title     = {{RawSLAM}: Online {HDR} Gaussian {SLAM} from Linear Radiance},
+  author    = {Orozco Gonz{\'a}lez, Marina and Merino, Luis},
+  booktitle = {International Conference on 3D Vision (3DV)},
+  year      = {2027}
+}
+```
+
+# License
+
+The code in each fork keeps the license of its original repository. The RawSLAM dataset is released under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
+
+# Acknowledgements
+
+RawSLAM builds on [MonoGS](https://github.com/muskie82/MonoGS), [SplaTAM](https://github.com/spla-tam/SplaTAM), [Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM), [DROID-W](https://github.com/MoyangLi00/DROID-W), [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) and their rasterizers. We thank their authors for releasing their code.
