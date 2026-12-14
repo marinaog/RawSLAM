@@ -10,7 +10,7 @@
 
   <h3 align="center">3DV 2027</h3>
 
-  <h3 align="center"><a href="https://arxiv.org/abs/2609.20589">Paper</a> | <a href="https://huggingface.co/datasets/marinaog00/RawSLAM">Dataset</a> | <a href="https://marinaog.github.io/RawSLAM/">Project Page</a></h3>
+  <h3 align="center"><a href="https://arxiv.org/abs/2609.20589">Paper</a> | <a href="https://github.com/marinaog/RawSLAM-MonoGS">Code</a> | <a href="https://huggingface.co/datasets/marinaog00/RawSLAM">Dataset</a> | <a href="https://marinaog.github.io/RawSLAM/">Project Page</a></h3>
   <div align="center"></div>
 </p>
 
@@ -29,17 +29,14 @@ This repository is the entry point to the RawSLAM code. Every method lives in a 
 
 # 1. RawSLAM
 
-Our method is built on [MonoGS](https://github.com/muskie82/MonoGS):
-
-| Code | Rasterizer |
-|---|---|
-| [**RawSLAM-MonoGS**](https://github.com/marinaog/RawSLAM-MonoGS) | [RawSLAM-diff-gaussian-rasterization-w-pose](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-pose) (git submodule) |
+<h2 align="center"><a href="https://github.com/marinaog/RawSLAM-MonoGS">marinaog/RawSLAM-MonoGS</a></h2>
+<p align="center"><b>The code of our method</b></p>
 
 ```bash
 git clone --recursive https://github.com/marinaog/RawSLAM-MonoGS.git
 ```
 
-See its README for installation and usage.
+RawSLAM is implemented on top of [MonoGS](https://github.com/muskie82/MonoGS). Its HDR rasterizer, [RawSLAM-diff-gaussian-rasterization-w-pose](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-pose), is included as a git submodule and installed with it. See the repository's README for installation and usage.
 
 # 2. Baselines
 

@@ -5,7 +5,7 @@
  */
 window.RAWSLAM_LINKS = {
   paper: "https://arxiv.org/abs/2609.20589",
-  code: "",           // e.g. "https://github.com/robotics-upo/RawSLAM"
+  code: "https://github.com/marinaog/RawSLAM",
   dataset: "https://huggingface.co/datasets/marinaog00/RawSLAM",   // part 1 (part 2: see RAWSLAM_SCENE_LINKS.candles)
   lab: "https://robotics.upo.es/",
   guide: ""          // getting-started page: set to "getting-started.html" when it is ready
@@ -27,4 +27,4 @@ window.RAWSLAM_SCENE_LINKS = {
 };
 
 /* GitHub repository used in the clone commands on getting-started.html */
-window.RAWSLAM_GIT_REPO = "https://github.com/<org>/RawSLAM.git";
+window.RAWSLAM_GIT_REPO = "https://github.com/marinaog/RawSLAM-MonoGS.git";
