@@ -42,7 +42,7 @@ RawSLAM is implemented on top of [MonoGS](https://github.com/muskie82/MonoGS). I
 
 The baselines of the paper, adapted to HDR input. Each fork points to its adapted rasterizer, so it is installed with the rest of the method.
 
-### [marinaog/RawSLAM-SplaTAM](https://github.com/marinaog/RawSLAM-SplaTAM)
+###  SplaTAM:     [marinaog/RawSLAM-SplaTAM](https://github.com/marinaog/RawSLAM-SplaTAM)
 
 ```bash
 git clone --recursive https://github.com/marinaog/RawSLAM-SplaTAM.git
@@ -50,7 +50,7 @@ git clone --recursive https://github.com/marinaog/RawSLAM-SplaTAM.git
 
 Adapted from [SplaTAM](https://github.com/spla-tam/SplaTAM). Rasterizer: [RawSLAM-diff-gaussian-rasterization-w-depth](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-depth) (git submodule).
 
-### [marinaog/RawSLAM-Gaussian-SLAM](https://github.com/marinaog/RawSLAM-Gaussian-SLAM)
+### Gaussian SLAM: [marinaog/RawSLAM-Gaussian-SLAM](https://github.com/marinaog/RawSLAM-Gaussian-SLAM)
 
 ```bash
 git clone https://github.com/marinaog/RawSLAM-Gaussian-SLAM.git
@@ -58,7 +58,7 @@ git clone https://github.com/marinaog/RawSLAM-Gaussian-SLAM.git
 
 Adapted from [Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM). Rasterizer: [RawSLAM-gaussian_rasterizer](https://github.com/marinaog/RawSLAM-gaussian_rasterizer) (installed by `environment.yml`).
 
-### [marinaog/RawSLAM-DROID-W](https://github.com/marinaog/RawSLAM-DROID-W)
+### DROID-W: [marinaog/RawSLAM-DROID-W](https://github.com/marinaog/RawSLAM-DROID-W)
 
 ```bash
 git clone --recursive https://github.com/marinaog/RawSLAM-DROID-W.git
@@ -66,7 +66,7 @@ git clone --recursive https://github.com/marinaog/RawSLAM-DROID-W.git
 
 Adapted from [DROID-W](https://github.com/MoyangLi00/DROID-W). Rasterizer: [RawSLAM-diff-gaussian-rasterization-w-pose](https://github.com/marinaog/RawSLAM-diff-gaussian-rasterization-w-pose) (git submodule, the same one as RawSLAM).
 
-### [marinaog/RawSLAM-ORB_SLAM2](https://github.com/marinaog/RawSLAM-ORB_SLAM2)
+### ORB-SLAM2: [marinaog/RawSLAM-ORB_SLAM2](https://github.com/marinaog/RawSLAM-ORB_SLAM2)
 
 ```bash
 git clone https://github.com/marinaog/RawSLAM-ORB_SLAM2.git
