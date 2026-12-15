@@ -16,11 +16,11 @@
 
 <p align="center">
   <a href="https://marinaog.github.io/RawSLAM/">
-    <img src="docs/static/videos/christmas/readme_teaser.webp" alt="RawSLAM teaser: LDR vs HDR novel views of the christmas scene" width="100%">
+    <img src="docs/static/videos/christmas/readme_video.webp" alt="RawSLAM: novel views of the christmas scene from the MonoGS baseline and from RawSLAM on 8-bit LDR and 16-bit HDR input, with the exposure changed after capture" width="100%">
   </a>
 </p>
 <p align="center">
-Novel views of the <i>christmas</i> scene rendered by our pipeline trained on 8-bit LDR input (left) and on 16-bit linear HDR input (right), shown as linear radiance above the diagonal and display-encoded below it.
+Novel views of the <i>christmas</i> scene: the MonoGS baseline, then our pipeline trained on 8-bit LDR input (left) and on 16-bit linear HDR input (right), shown as linear radiance (top) and tonemapped (bottom).
 The HDR map stores linear scene radiance, so its novel views can be re-exposed and white-balanced after capture: try it in the interactive viewer on the <a href="https://marinaog.github.io/RawSLAM/">project page</a>.
 </p>
 <br>
