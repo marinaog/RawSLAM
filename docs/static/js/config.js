@@ -8,7 +8,7 @@ window.RAWSLAM_LINKS = {
   code: "https://github.com/marinaog/RawSLAM",
   dataset: "https://huggingface.co/datasets/marinaog00/RawSLAM",   // part 1 (part 2: see RAWSLAM_SCENE_LINKS.candles)
   lab: "https://robotics.upo.es/",
-  guide: ""          // getting-started page: set to "getting-started.html" when it is ready
+  guide: "getting-started.html"
 };
 
 /* Download page of each scene of the dataset cards (the dataset is split in two repositories:
