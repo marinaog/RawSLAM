@@ -80,6 +80,14 @@ Adapted from [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2).
 
 The dataset is available on Hugging Face in two parts: [part 1](https://huggingface.co/datasets/marinaog00/RawSLAM) and [part 2](https://huggingface.co/datasets/marinaog002/rawslam2) (*candles* scene).
 
+
+# Acknowledgements
+
+This work builds on the first author’s master’s thesis at the University of Amsterdam, supervised by Vladimir Yugay and Xiaoyan Xing, who contributed to the initial idea, guided the thesis, and provided feedback during the early stages of this work. We also thank Dr. Arnoud Visser, the Intelligent Robotics Lab and the CVLab at the University of Amsterdam for providing the equipment and facilities used for data collection.
+
+RawSLAM builds on [MonoGS](https://github.com/muskie82/MonoGS), [SplaTAM](https://github.com/spla-tam/SplaTAM), [Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM), [DROID-W](https://github.com/MoyangLi00/DROID-W), [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) and their rasterizers. We thank their authors for releasing their code.
+
+
 # Citation
 
 If you use RawSLAM or its dataset, please cite:
@@ -97,8 +105,3 @@ If you use RawSLAM or its dataset, please cite:
 
 The code in each fork keeps the license of its original repository. The RawSLAM dataset is released under the [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) license.
 
-# Acknowledgements
-
-This work builds on the first author’s master’s thesis at the University of Amsterdam, supervised by Vladimir Yugay and Xiaoyan Xing, who contributed to the initial idea, guided the thesis, and provided feedback during the early stages of this work. We also thank Dr. Arnoud Visser, the Intelligent Robotics Lab and the CVLab at the University of Amsterdam for providing the equipment and facilities used for data collection.
-
-RawSLAM builds on [MonoGS](https://github.com/muskie82/MonoGS), [SplaTAM](https://github.com/spla-tam/SplaTAM), [Gaussian-SLAM](https://github.com/VladimirYugay/Gaussian-SLAM), [DROID-W](https://github.com/MoyangLi00/DROID-W), [ORB-SLAM2](https://github.com/raulmur/ORB_SLAM2) and their rasterizers. We thank their authors for releasing their code.
